@@ -1,0 +1,7 @@
+{
+  "uniqueid": "EddsMapPainter",
+  "name": "Edd's Map Painter",
+  "description": "Paint your own map before starting a new game: press \"Paint a Map\" under \"New Map\".",
+  "author": "Edd",
+  "version": "1.1.0"
+}
